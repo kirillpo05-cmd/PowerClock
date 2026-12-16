@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:23:15Z",
+  "updated_at": "2026-12-16T21:34:19Z",
   "window_days": 60,
   "zones": {
     "LV": {
@@ -24,7 +24,7 @@
         { "month": 9, "avg": 96.44 },
         { "month": 10, "avg": 108.94 },
         { "month": 11, "avg": 162.54 },
-        { "month": 12, "avg": 115.82 }
+        { "month": 12, "avg": 116.8 }
       ],
       "window_avg": 183.64
     },
@@ -50,7 +50,7 @@
         { "month": 9, "avg": 78.08 },
         { "month": 10, "avg": 85.97 },
         { "month": 11, "avg": 129.55 },
-        { "month": 12, "avg": 104.84 }
+        { "month": 12, "avg": 105.98 }
       ],
       "window_avg": 146.77
     },
@@ -76,7 +76,7 @@
         { "month": 9, "avg": 96.32 },
         { "month": 10, "avg": 109.35 },
         { "month": 11, "avg": 170.65 },
-        { "month": 12, "avg": 134.73 }
+        { "month": 12, "avg": 135.34 }
       ],
       "window_avg": 206.67
     }
